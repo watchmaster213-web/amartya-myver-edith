@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071018">
+    <meta name="description" content="Meet EDITH: your cinematic, everyday AI assistant.">
+    <title>EDITH — AI Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="/" aria-label="EDITH home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>EDITH<span class="brand-period">.</span></span>
+        </a>
+        <div class="sidebar-rule"></div>
+        <button class="new-chat" id="new-chat" type="button"><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
+        <p class="side-label">YOUR SPACE</p>
+        <div class="nav-item active"><span class="nav-icon">◉</span> Assistant <span class="active-dot"></span></div>
+        <div class="sidebar-bottom">
+          <div class="connection-card">
+            <span class="connection-indicator"></span>
+            <div><strong>CORE SYSTEMS</strong><small id="connection-status">Awaiting connection</small></div>
+            <span class="connection-pulse"></span>
+          </div>
+          <div class="profile"><div class="avatar">Y</div><div><strong>YOU</strong><small>Personal workspace</small></div><span class="profile-menu">···</span></div>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobile-menu" aria-label="Toggle navigation" type="button">☰</button>
+          <div class="breadcrumb"><span>WORKSPACE</span><b>/</b><strong>ASSISTANT</strong></div>
+          <div class="topbar-right"><span class="secure-label"><span>⌑</span> PRIVATE SESSION</span><span class="topbar-divider"></span><button class="help-button" type="button" title="EDITH assistant">?</button></div>
+        </header>
+
+        <section class="workspace" aria-label="EDITH assistant conversation">
+          <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+          <div class="chat-column">
+            <div class="system-line"><span class="system-line-dot"></span> EDITH ONLINE <span class="system-line-separator">/</span> PERSONAL ASSISTANT</div>
+            <div class="welcome" id="welcome">
+              <div class="orb-wrap" aria-hidden="true">
+                <div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div><div class="orb-ring ring-three"></div>
+                <div class="orb"><div class="orb-core"></div><div class="orb-shine"></div></div>
+                <span class="orb-cross cross-top">+</span><span class="orb-cross cross-bottom">+</span>
+              </div>
+              <p class="eyebrow">YOUR PERSONAL AI</p>
+              <h1>At your service<span class="heading-period">.</span></h1>
+              <p class="welcome-copy">A little more clarity. A lot more possibility.<br>What can I help you with today?</p>
+              <div class="suggestions" id="suggestions">
+                <button class="suggestion" data-prompt="Help me plan a focused, productive day."><span class="suggestion-icon">◷</span><span><strong>Plan my day</strong><small>Make a little room to think</small></span><span class="suggestion-arrow">↗</span></button>
+                <button class="suggestion" data-prompt="Explain a complex topic in simple terms. Give me a few topic ideas too."><span class="suggestion-icon">⌘</span><span><strong>Make it make sense</strong><small>Untangle a tricky topic</small></span><span class="suggestion-arrow">↗</span></button>
+                <button class="suggestion" data-prompt="Help me brainstorm creative ideas for a project. Ask me what it's about first."><span class="suggestion-icon">✳</span><span><strong>Think creatively</strong><small>Get a fresh perspective</small></span><span class="suggestion-arrow">↗</span></button>
+                <button class="suggestion" data-prompt="Help me write a clear, thoughtful message. Ask me who it's for and what I want to say."><span class="suggestion-icon">↗</span><span><strong>Find the right words</strong><small>Shape a message or story</small></span><span class="suggestion-arrow">↗</span></button>
+              </div>
+            </div>
+            <div class="messages" id="messages" aria-live="polite" aria-label="Conversation messages"></div>
+            <div class="typing-indicator" id="typing-indicator" aria-label="EDITH is thinking" hidden><span class="assistant-avatar mini-avatar"><i></i></span><div class="typing-bubble"><span></span><span></span><span></span></div><small>EDITH IS THINKING</small></div>
+            <div class="composer-area">
+              <form class="composer" id="chat-form">
+                <button class="attach-button" type="button" aria-label="Attachments are not available yet" title="Attachments coming soon" disabled>＋</button>
+                <textarea id="message-input" rows="1" maxlength="8000" placeholder="Ask me anything…" aria-label="Message EDITH"></textarea>
+                <div class="composer-tools"><span class="composer-hint">ENTER TO SEND <i>·</i> SHIFT + ENTER FOR NEW LINE</span><button class="send-button" id="send-button" type="submit" aria-label="Send message" disabled><span>↗</span></button></div>
+              </form>
+              <p class="disclaimer"><span>✦</span> EDITH can make mistakes. Check important information.</p>
+            </div>
+          </div>
+          <div class="corner-readout" aria-hidden="true"><span>SYS. 01</span><span>AI INTERFACE</span><span>v1.0.0</span></div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "edith-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A cinematic, EDITH-inspired AI assistant interface with a private server-side model connection.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
